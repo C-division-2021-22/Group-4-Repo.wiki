@@ -17,7 +17,7 @@
 |------|------|--------|---------|---------|------|
 |**3.** | Pooja Dongare | Electronics and communication Engineering | <ul><li>Swimming</li><li>Playing</li><li>Traveling</li><li>Reading books | Kurli|![wikiimages](https://user-images.githubusercontent.com/105493121/168604374-20fa943f-ca4d-49d0-a143-4ee004abf79a.jpeg)|
 
-# Siddhart
+# Siddharth
 |**Sn no** |**Name** | **Branch** | **Hobbies** | **Address**| **Photo**|
 |------|------|--------|---------|---------|------|
 |**4.**|SIDDHARTH N H|COMPUTER SCIENCE|<ul><li>BATMINTON</li><li>ART/DRAWING</li><li>PHOTOGRAPHY</li><li>MEDITATE|BELAGAVI|![WhatsApp Image 2022-05-16 at 10 23 18 PM](https://user-images.githubusercontent.com/105492825/168645034-6257db09-3e35-4f4d-8bed-3fff4089cea0.jpeg)
