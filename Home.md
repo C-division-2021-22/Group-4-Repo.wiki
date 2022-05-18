@@ -2,7 +2,7 @@
 ## Group mentor = B G Koujalagi
 ***
 
-#Atharva
+# Atharva
 |**Sn no** |**Name** | **Branch** | **Hobbies** | **Address**| **Photo**|
 |------|------|--------|---------|---------|------|
 |**1.** | Atharva Rasane | Computer Science | <ul><li>Video games</li><li>Reading</li><li>Movies | Belgaum |![IMGhg](https://user-images.githubusercontent.com/105492712/168580079-6be433f0-a78f-4307-aa1d-901a3464fbd1.jpg)|
