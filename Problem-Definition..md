@@ -21,8 +21,7 @@
 |14| Do you want the machine to use only dry colours or even the wet colours to draw patterns? | Both colours | Function |
 |15| Do you want the machine to play any music while its drawing patterns? | Not necessary | Function |
 |16| What is your budget for this machine? | Rs.3000 | Constraints |
-|17| By what date do you want the machines to be delivered? | August 31st | Constraints |
-|18| Do you want it to be able to connect with multiple types of devices? | No | Function |
-|19| Do you want any logo/writing printed on the machine? | I would like to have my company logo on it | Constraints |
-|20| Do you have any specific colour in mind for the machine? | White if possible | Constraints |
-|21| What is the minimum resolution/size of the pattern you want the machine to draw? | 20cmx20cm. | Constraints | 
+|17| By what date do you want the machines to be delivered? | August 31st | Constraint|
+|18| Do you want any logo/writing printed on the machine? | I would like to have my company logo on it | Constraints |
+|19| Do you have any specific colour in mind for the machine? | White if possible | Constraints |
+|20| What is the minimum resolution/size of the pattern you want the machine to draw? | 20cmx20cm. | Constraints | 
