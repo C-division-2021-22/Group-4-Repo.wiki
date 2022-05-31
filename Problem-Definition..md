@@ -48,7 +48,7 @@
 |6|there must be logo on machine.|
 
 
-## 1.3 Identifying Function.
+## 1.4 Identifying Function.
 ### Step3:Prepare a list of functions.
 |SI.No| Functions|
 |-----|----------|
