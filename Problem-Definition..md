@@ -25,3 +25,4 @@
 |18| Do you want any logo/writing printed on the machine? | I would like to have my company logo on it | Constraints |
 |19| Do you have any specific colour in mind for the machine? | White if possible | Constraints |
 |20| What is the minimum resolution/size of the pattern you want the machine to draw? | 20cmx20cm. | Constraints | 
+
