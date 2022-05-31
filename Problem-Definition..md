@@ -26,7 +26,7 @@
 |19| Do you have any specific colour in mind for the machine? | White if possible | Constraints |
 |20| What is the minimum resolution/size of the pattern you want the machine to draw? | 20cmx20cm. | Constraints | 
 
-## Identifying Client's Objectives
+## 1.2 Identifying Client's Objectives
 ### Step 1:Prepare a list of design objectives.
 |SI.No| Objectives |
 |-----|------------|
@@ -36,4 +36,14 @@
 |4| Machine should be portable.|
 |5| Machine should have minimum colour tank capacity.|
 
+## 1.3 Identifying Function.
+### Step2:Prepare a list of functions.
+|SI.No| Functions|
+|-----|----------|
+|1|Using different colours in art.|
+|2|Holding of pen and paper.|
+|3|Indication when work is done. |
+|4|Machine connects with multiple devices.|
+|5|option for a machine to draw a pattern more accurately at the cost of time.|
+|6|Read the pattern.|
 
