@@ -36,8 +36,19 @@
 |4| Machine should be portable.|
 |5| Machine should have minimum colour tank capacity.|
 
+## 1.3 Identify Constraints.
+###Step2: Prepare the list of design Constraints.
+|SI.NO| Constarints |
+|1|Size of the machine should be 20cmx18cmx8cm.|
+|2|Minimum drawing size should be 20cmx20cm.|
+|3|Machine should be less weighted.|
+|4|Voltage applied for a machine should be 230v.|
+|5|Budget should be less than Rs.3000.|
+|6|there must be logo on machine.|
+
+
 ## 1.3 Identifying Function.
-### Step2:Prepare a list of functions.
+### Step3:Prepare a list of functions.
 |SI.No| Functions|
 |-----|----------|
 |1|Using different colours in art.|
@@ -46,4 +57,6 @@
 |4|Machine connects with multiple devices.|
 |5|option for a machine to draw a pattern more accurately at the cost of time.|
 |6|Read the pattern.|
+
+
 
