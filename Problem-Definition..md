@@ -1,6 +1,7 @@
 # NEED STATEMENT :
 
 ## In an art and craft supply store , there is need for a machine which can draw drawing or patterns..
+### 1.1 Question and Answers.
 
 |SL.NO|QUESTIONS|ANSWER|OBJECTIVE/FUNCTION/CONSTRAINT|
 |-----|---------|------|-----------------------------|
