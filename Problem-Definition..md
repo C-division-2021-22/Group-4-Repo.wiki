@@ -16,3 +16,13 @@
 |09| what should be the size of the machine?. | 4 kg.| Constraints |
 |10| what is the minimum colour tank capacity of the machine? | 500. | Objective |
 |11| do you want it to be able to connect with multiple devices? | no. | Function |
+|12| On how much voltage supply you want this machine to work? or How much voltage your art store supply? |230 V | Constraints |
+|13| Is there any specific mechanism that you want to use the machine? | No | Constraints |
+|14| Do you want the machine to use only dry colours or even the wet colours to draw patterns? | Both colours | Function |
+|15| Do you want the machine to play any music while its drawing patterns? | Not necessary | Function |
+|16| What is your budget for this machine? | Rs.3000 | Constraints |
+|17| By what date do you want the machines to be delivered? | August 31st | Constraints |
+|18| Do you want it to be able to connect with multiple types of devices? | No | Function |
+|19| Do you want any logo/writing printed on the machine? | I would like to have my company logo on it | Constraints |
+|20| Do you have any specific colour in mind for the machine? | White if possible | Constraints |
+|21| What is the minimum resolution/size of the pattern you want the machine to draw? | 20cmx20cm. | Constraints | 
