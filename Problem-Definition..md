@@ -39,6 +39,7 @@
 ## 1.3 Identify Constraints.
 ###Step2: Prepare the list of design Constraints.
 |SI.NO| Constarints |
+|-----|-------------|
 |1|Size of the machine should be 20cmx18cmx8cm.|
 |2|Minimum drawing size should be 20cmx20cm.|
 |3|Machine should be less weighted.|
