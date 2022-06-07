@@ -5,3 +5,19 @@
 ![71i-11EEL7L _SX522_](https://user-images.githubusercontent.com/105492712/172500007-e83accc4-478b-4737-a5ab-4cb696f98978.jpg)
 
 Amazon Link: https://www.amazon.in/Techno-Tirupati-Axidraw-perfect-Plotter-Drawing/dp/B09P74DB9Q/ref=sr_1_3?keywords=pen+plotter+machine&qid=1654644389&sprefix=pen+plotter%2Caps%2C438&sr=8-3
+
+# Pugh Chart
+|Design Objectives | Weights | Atharva | Pooja | Amruta | Siddharth |
+|------------------|---------|---------|-------|--------|-----------|
+|Aesthetics |@|@|@|@|@|
+|Cost |@|@|@|@|@|
+|Installation |@|@|@|@|@|
+|Safety |@|@|@|@|@|
+|Ease of use |@|@|@|@|@|
+|Maintenance |@|@|@|@|@|
+|Space |@|@|@|@|@|
+|Portable |@|@|@|@|@|
+|Score(+) |@|@|@|@|@|
+|Score(-) |@|@|@|@|@|
+|Total |@|@|@|@|@|
+|@|@|@|@|@|@|
