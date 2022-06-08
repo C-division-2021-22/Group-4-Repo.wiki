@@ -5,19 +5,23 @@
 ![71i-11EEL7L _SX522_](https://user-images.githubusercontent.com/105492712/172500007-e83accc4-478b-4737-a5ab-4cb696f98978.jpg)
 
 Amazon Link: https://www.amazon.in/Techno-Tirupati-Axidraw-perfect-Plotter-Drawing/dp/B09P74DB9Q/ref=sr_1_3?keywords=pen+plotter+machine&qid=1654644389&sprefix=pen+plotter%2Caps%2C438&sr=8-3
+# FINAL DESIGN
+![expoDesign](https://user-images.githubusercontent.com/105492739/172521889-8ffc1bed-4a78-4ba5-9bcc-2a00e98e264a.jpeg)
+
+
 
 # Pugh Chart
 |Design Objectives | Weights | Atharva | Pooja | Amruta | Siddharth |
 |------------------|---------|---------|-------|--------|-----------|
 |Aesthetics |8|-2|DATUM|1|1|
 |Cost |10|-1|DATUM|-1|-1|
-|Installation |6|1|@|@|0|
-|Safety |8|1|@|@|1|
-|Ease of use |5|@|@|@|0|
-|Maintenance |6|@|@|@|0|
-|Space |5|@|@|@|0|
-|Portable |7|@|@|@|0|
-|Score(+) |@|@|@|@|@|
-|Score(-) |@|@|@|@|@|
-|Total |@|@|@|@|@|
+|Installation |6|1|DATUM|0|0|
+|Safety |8|1|DATUM|@|1|
+|Ease of use |5|0|DATUM|-1|0|
+|Maintenance |6|0|DATUM|0|0|
+|Space |5|0|DATUM|0|0|
+|Portable |7|0|DATUM|0|0|
+|Score(+) ||-26|0|-15|-10|
+|Score(-) ||14|0|8|16|
+|Total ||-12|0|-7|6|
 |@|@|@|@|@|@|
