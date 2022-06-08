@@ -20,7 +20,7 @@ Amazon Link: https://www.amazon.in/Techno-Tirupati-Axidraw-perfect-Plotter-Drawi
 |Ease of use |5|0|DATUM|-1|0|
 |Maintenance |6|0|DATUM|0|0|
 |Space |5|0|DATUM|0|0|
-|Portable |7|0|DATUM|0|0|
+|Portable |5|0|DATUM|0|0|
 |Score(+) ||-26|0|-15|-10|
 |Score(-) ||14|0|8|16|
 |Total ||-12|0|-7|6|
