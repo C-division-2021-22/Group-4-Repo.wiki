@@ -24,4 +24,4 @@ Amazon Link: https://www.amazon.in/Techno-Tirupati-Axidraw-perfect-Plotter-Drawi
 |Score(+) ||-26|0|-15|-10|
 |Score(-) ||14|0|8|16|
 |Total ||-12|0|-7|6|
-|@|@|@|@|@|@|
+
