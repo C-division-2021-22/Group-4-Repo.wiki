@@ -16,7 +16,7 @@ Amazon Link: https://www.amazon.in/Techno-Tirupati-Axidraw-perfect-Plotter-Drawi
 |Aesthetics |8|-2|DATUM|1|1|
 |Cost |10|-1|DATUM|-1|-1|
 |Installation |6|1|DATUM|0|0|
-|Safety |8|1|DATUM|@|1|
+|Safety |8|1|DATUM|0|1|
 |Ease of use |5|0|DATUM|-1|0|
 |Maintenance |6|0|DATUM|0|0|
 |Space |5|0|DATUM|0|0|
