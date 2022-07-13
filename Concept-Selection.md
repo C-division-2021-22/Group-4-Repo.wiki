@@ -6,7 +6,7 @@
 
 Amazon Link: https://www.amazon.in/Techno-Tirupati-Axidraw-perfect-Plotter-Drawing/dp/B09P74DB9Q/ref=sr_1_3?keywords=pen+plotter+machine&qid=1654644389&sprefix=pen+plotter%2Caps%2C438&sr=8-3
 # FINAL DESIGN
-![expoDesign](https://user-images.githubusercontent.com/105492739/172521889-8ffc1bed-4a78-4ba5-9bcc-2a00e98e264a.jpeg)
+![IMG_20220603_133554 - Copy](https://user-images.githubusercontent.com/105493091/171815130-5d4bd4a3-f203-4313-8bc5-3a6796cd9e56.jpg)
 
 
 
@@ -16,12 +16,12 @@ Amazon Link: https://www.amazon.in/Techno-Tirupati-Axidraw-perfect-Plotter-Drawi
 |Aesthetics |8|-2|DATUM|1|1|
 |Cost |10|-1|DATUM|-1|-1|
 |Installation |6|1|DATUM|0|0|
-|Safety |8|1|DATUM|0|1|
-|Ease of use |5|0|DATUM|-1|0|
+|Safety |8|1|DATUM|1|0|
+|Ease of use |5|0|DATUM|0|-1|
 |Maintenance |6|0|DATUM|0|0|
 |Space |5|0|DATUM|0|0|
 |Portable |5|0|DATUM|0|0|
-|Score(+) ||-26|0|-15|-10|
-|Score(-) ||14|0|8|16|
-|Total ||-12|0|-7|6|
+|Score(+) ||-26|0|-10|-15|
+|Score(-) ||14|0|16|8|
+|Total ||-12|0|6|-7|
 
