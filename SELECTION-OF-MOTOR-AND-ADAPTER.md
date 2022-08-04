@@ -28,9 +28,12 @@
    ### 3.Mass of linear bearings
        Mass of linear four bearings = 4(50) g
                                     = 200 g
-    ### 4.Mass of servo motor = 9 g
-    ### 5.Mass of pen = 1.5 g
-   ###  6.Mass of penholder :
+    
+### 4.Mass of servo motor = 9 g
+    
+### 5.Mass of pen = 1.5 g
+  
+ ###  6.Mass of penholder :
           Volume of penholder = length * breadth * height 
                        = 8cm * 5.5cm * 0.8cm
                        =35.2 g
