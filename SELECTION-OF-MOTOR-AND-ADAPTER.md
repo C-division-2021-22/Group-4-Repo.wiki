@@ -70,3 +70,5 @@
  |  2    |  Servo Motor| 1| 5 | 3x10^-3 |(1x3x10^-3x1.5) = 4.5 x 10^-3 mA| 
  |  3    |  Stepper Motor| 2| 5x2 =10 | 240x2=480 |(480x1x1.5) = 720 mA| 
  |||||Total Current |1095 mA |
+ 
+## Required power adapter is : 1095mA @ 20V
