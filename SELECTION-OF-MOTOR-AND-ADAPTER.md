@@ -61,12 +61,12 @@
       Torque = Force * perpendicular distance * Factor of safety
              = 0.0494 * 0.75 * 2
              = 0.0741 kg-cm
-       Therefore we decided to choose 1200 rpm stepper motor.
+       Therefore we decided to choose stepper motor.
 
 # ADAPTER SELECTION :
  | Sl.No.| Component | Quantity | Voltage (V) | Current (mA) | Current Calculation |
- |-------|
- | 1     | Arduino   |  1       |    5        |     250      | (1x250x1.5)= 375 mA |          
-
-
-
+ |-------|-----------|----------|-------------|--------------|---------------------|
+ |  1    |  Arduino   |  1       |    5        |     250      | (1x250x1.5)= 375 mA |          
+ |  2    |  Servo Motor| 1| 5 | 3x10^-3 |(1x3x10^-3x1.5) = 4.5 x 10^-3 mA| 
+ |  3    |  Stepper Motor| 2| 5x2 =10 | 240x2=480 |(480x1x1.5) = 720 mA| 
+ |||||Total Current |1095 mA |
