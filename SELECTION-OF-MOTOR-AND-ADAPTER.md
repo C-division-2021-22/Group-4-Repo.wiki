@@ -62,7 +62,11 @@
              = 0.0494 * 0.75 * 2
              = 0.0741 kg-cm
        Therefore we decided to choose 1200 rpm stepper motor.
-                 
+
+# ADAPTER SELECTION :
+ | Sl.No.| Component | Quantity | Voltage (V) | Current (mA) | Current Calculation |
+ |-------|
+ | 1     | Arduino   |  1       |    5        |     250      | (1x250x1.5)= 375 mA |          
 
 
 
